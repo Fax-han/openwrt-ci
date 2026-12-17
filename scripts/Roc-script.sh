@@ -325,5 +325,9 @@ if package_enabled ua3f; then
   clone_repository https://github.com/SunBK201/UA3F master package/UA3F
 fi
 
+if package_enabled luci-app-fastnet fastnet; then
+  git_sparse_clone main https://github.com/kenzok8/small-package fastnet luci-app-fastnet
+fi
+
 ./scripts/feeds update -i -a
 ./scripts/feeds install -a

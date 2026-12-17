@@ -321,5 +321,9 @@ fi
 # 清理 PassWall 的 chnlist 规则文件
 # echo "baidu.com"  > package/luci-app-passwall/luci-app-passwall/root/usr/share/passwall/rules/chnlist
 
+if package_enabled ua3f; then
+  clone_repository https://github.com/SunBK201/UA3F master package/UA3F
+fi
+
 ./scripts/feeds update -i -a
 ./scripts/feeds install -a

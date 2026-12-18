@@ -326,7 +326,7 @@ if package_enabled ua3f; then
 fi
 
 if package_enabled luci-app-fastnet fastnet; then
-  git_sparse_clone main https://github.com/kenzok8/small-package fastnet luci-app-fastnet
+  git_sparse_clone main https://github.com/kenzok8/small-package fastnet luci-app-fastnet linkease-app-entry luci-lib-linkeaseauth
 fi
 
 ./scripts/feeds update -i -a
